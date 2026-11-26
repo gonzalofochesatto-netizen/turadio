@@ -55,13 +55,13 @@ export const Footer = () => {
             </div>
             <div className="flex items-center gap-2">
               <a
-                href="https://www.instagram.com/turadioeninternet.ar/"
+                href="https://www.instagram.com/eninternetradio/"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram de Tu Radio en Internet: @turadioeninternet.ar (se abre en una pestaña nueva)"
+                aria-label="Instagram de Tu Radio en Internet: @eninternetradio (se abre en una pestaña nueva)"
                 className="flex items-center gap-2 hover:text-foreground transition-colors"
               >
-                <Instagram className="h-4 w-4 text-primary" /> Instagram @turadioeninternet.ar
+                <Instagram className="h-4 w-4 text-primary" /> Instagram @eninternetradio
               </a>
             </div>
           </div>

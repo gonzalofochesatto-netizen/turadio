@@ -58,6 +58,14 @@ describe("homepage initial HTML", () => {
         expect(answer, question.name).toBeDefined();
       }
       expect(doc.querySelector("main")?.innerHTML).not.toContain("opacity:0");
+      // The footer must point at the current Instagram account, not an older profile.
+      const insta = doc.querySelector('footer a[href="https://www.instagram.com/eninternetradio/"]');
+      expect(insta).not.toBeNull();
+      expect(insta?.getAttribute("target")).toBe("_blank");
+      expect(insta?.getAttribute("rel")).toContain("noopener noreferrer");
+      expect(doc.body.innerHTML).not.toContain("turadioeninternet.ar");
+      // Social metadata must advertise the same current account.
+      expect(JSON.stringify(schemas)).toContain("instagram.com/eninternetradio");
     } finally {
       await server.close();
     }
