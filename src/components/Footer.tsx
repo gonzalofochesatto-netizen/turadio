@@ -37,8 +37,8 @@ export const Footer = () => {
               src={logoWordmarkDataUrl}
               alt="Tu Radio en Internet"
               className="h-11 w-auto md:h-12"
-              width={361}
-              height={110}
+              width={362}
+              height={120}
               loading="lazy"
             />
           </div>

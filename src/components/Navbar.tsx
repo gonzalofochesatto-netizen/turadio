@@ -34,8 +34,8 @@ export const Navbar = () => {
             src={logoWordmarkDataUrl}
             alt="Tu Radio en Internet"
             className="h-10 w-auto md:h-12"
-            width={361}
-            height={110}
+            width={362}
+            height={120}
           />
         </a>
 
