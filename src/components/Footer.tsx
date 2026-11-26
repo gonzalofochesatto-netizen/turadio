@@ -1,5 +1,5 @@
 import { Instagram, Mail, MapPin } from "lucide-react";
-import logoUrl from "@/assets/logo.png";
+import { logoWordmarkDataUrl } from "@/assets/logo-wordmark";
 
 const cols = [
   {
@@ -32,16 +32,15 @@ export const Footer = () => {
     <footer id="contacto" className="relative border-t border-border bg-card/30 pt-20 pb-28">
       <div className="container grid gap-12 lg:grid-cols-5">
         <div className="lg:col-span-2 space-y-5">
-          <div className="flex items-center gap-2 font-display font-bold text-lg">
+          <div className="flex items-center">
             <img
-              src={logoUrl}
-              alt="Logo Tu Radio en Internet"
-              className="h-11 w-11 rounded-full shadow-glow"
-              width={44}
-              height={44}
+              src={logoWordmarkDataUrl}
+              alt="Tu Radio en Internet"
+              className="h-11 w-auto md:h-12"
+              width={361}
+              height={110}
               loading="lazy"
             />
-            <span>Tu Radio en Internet<span className="text-primary">.</span></span>
           </div>
           <p className="text-muted-foreground max-w-sm leading-relaxed">
             Plataforma profesional de streaming, hosting y desarrollo para radios online.

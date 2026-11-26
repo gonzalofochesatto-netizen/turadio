@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logoUrl from "@/assets/logo.png";
+import { logoWordmarkDataUrl } from "@/assets/logo-wordmark";
 
 const links = [
   { href: "#servicios", label: "Servicios" },
@@ -29,15 +29,14 @@ export const Navbar = () => {
       }`}
     >
       <nav className="container flex h-16 items-center justify-between" aria-label="Principal">
-        <a href="#" className="flex items-center gap-2 font-display font-bold text-lg">
+        <a href="#" className="flex items-center" aria-label="Tu Radio en Internet - inicio">
           <img
-            src={logoUrl}
-            alt="Logo Tu Radio en Internet - streaming de radio online"
-            className="h-10 w-10 rounded-full shadow-glow"
-            width={40}
-            height={40}
+            src={logoWordmarkDataUrl}
+            alt="Tu Radio en Internet"
+            className="h-10 w-auto md:h-12"
+            width={361}
+            height={110}
           />
-          <span>Tu Radio en Internet<span className="text-primary">.</span></span>
         </a>
 
         <ul className="hidden lg:flex items-center gap-8 text-sm text-muted-foreground">
